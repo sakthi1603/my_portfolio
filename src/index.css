@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+*{
+   
+    box-sizing: border-box;
+}
+
+body {
+   
+    font-family: "JetBrains Mono", monospace;
+    background-color: rgb(7, 19, 33);
+    color: white;
+}
+.text-outline{
+    -webkit-text-stroke: 1px white;
+}
+.group:hover .text-outline-hover{
+    -webkit-text-stroke: 1px #00ff99;
+    color:transparent;
+}
